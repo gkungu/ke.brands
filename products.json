@@ -1,0 +1,15 @@
+[
+  {
+    "name": "A's Cap",
+    "price": 2500,
+    "images": [
+      "images/IMG_3406.jpg",
+      "images/IMG_E3416.jpg",
+      "images/IMG_E3417.jpg",
+      "images/IMG_E3418.jpg"
+    ],
+    "paypal": "https://www.paypal.com/paypalme/YOURPAYPALLINK",
+    "whatsapp": "https://wa.me/2547XXXXXXXX",
+    "description": "High-quality A's cap, perfect for casual wear. Adjustable fit, stylish design."
+  }
+]
